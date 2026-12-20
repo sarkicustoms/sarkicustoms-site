@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sarki Customs — Custom hardware &amp; DIY electronics</title>
+  <meta name="description" content="Sarki Customs is a one-person shop building custom hardware and DIY electronics kits by hand. Kits, one-off builds and build videos. Store coming soon.">
+  <link rel="canonical" href="https://sarkicustoms.com/">
+  <meta name="theme-color" content="#0a0b0d">
+  <meta name="color-scheme" content="dark">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="main.js" defer></script>
+
+  <!-- Open Graph / social previews (links shared on Discord, iMessage, X, etc.) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Sarki Customs">
+  <meta property="og:title" content="Sarki Customs — Custom hardware &amp; DIY electronics">
+  <meta property="og:description" content="Custom hardware and DIY electronics kits, built by hand and shown step by step. Store coming soon.">
+  <meta property="og:url" content="https://sarkicustoms.com/">
+  <meta property="og:image" content="https://sarkicustoms.com/images/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The Sarki Customs logo over a dark, blurred photo collage.">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <!-- LOGO: text logo for now. To use an image instead, replace everything
+           inside this <a> with:
+           <img src="images/logo.svg" alt="Sarki Customs" width="160" height="32"> -->
+      <a class="logo" href="#top" aria-label="Sarki Customs, back to top">
+        <svg class="logo__mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+          <rect class="logo__mark-bg" x="1" y="1" width="30" height="30" rx="7"/>
+          <path class="logo__mark-trace" d="M21 9H13a3.5 3.5 0 0 0 0 7h6a3.5 3.5 0 0 1 0 7H11"/>
+          <circle class="logo__mark-pad" cx="23.5" cy="9" r="2.5"/>
+          <circle class="logo__mark-pad" cx="8.5" cy="23" r="2.5"/>
+        </svg>
+        <span class="logo__word">Sarki<span class="logo__sub">Customs</span></span>
+      </a>
+
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#coming">Kits</a></li>
+          <!-- SHOP NAV LINK: hidden until the store launches. Delete `hidden` to show it. -->
+          <li hidden><a href="#shop">Shop</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <!-- ============================== HERO ============================== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <!-- Blurred background. Regenerate with: python3 tools/make_images.py -->
+      <picture class="hero__bg">
+        <source media="(min-aspect-ratio: 1/1)" srcset="images/hero-wide.webp" type="image/webp">
+        <source srcset="images/hero-tall.webp" type="image/webp">
+        <img src="images/hero-tall.jpg" alt="" width="720" height="1280" fetchpriority="high">
+      </picture>
+
+      <div class="container hero__content">
+        <p class="eyebrow">Custom hardware · DIY electronics</p>
+        <h1 id="hero-title" class="hero__title">Sarki <span>Customs</span></h1>
+        <p class="hero__tagline">Kits and one-off builds, made by hand and shown step by step, from first solder joint to final test.</p>
+        <p class="status"><span class="status__dot" aria-hidden="true"></span>Store coming soon</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#coming">See what's coming</a>
+          <a class="btn btn--ghost" href="#contact">Get in touch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== ABOUT ============================= -->
+    <section id="about" class="section" aria-labelledby="about-title">
+      <div class="container about">
+        <!-- ABOUT PLACEHOLDER: rewrite the heading, both paragraphs and the
+             spec list below in your own words. -->
+        <div class="about__copy">
+          <p class="section-label">01 / About</p>
+          <h2 id="about-title" class="section-title">Built by hand, one board at a time.</h2>
+          <p>Sarki Customs is a one-person hardware shop. I design and build DIY electronics kits and custom hardware: the projects I wanted to find when I started out, with parts you can actually get and instructions that don't skip steps.</p>
+          <p>Everything gets prototyped and tested on my own bench first, and the builds get filmed. If you want to see how something is made before you build it yourself, the videos are the place to start.</p>
+        </div>
+
+        <dl class="spec" aria-label="Shop at a glance">
+          <div><dt>Shop</dt><dd>One person</dd></div>
+          <div><dt>Makes</dt><dd>Kits + custom builds</dd></div>
+          <div><dt>Shows</dt><dd>Build videos</dd></div>
+          <div><dt>Store</dt><dd class="spec__accent">Coming soon</dd></div>
+        </dl>
+        <!-- /ABOUT PLACEHOLDER -->
+      </div>
+    </section>
+
+    <!-- ========================== WHAT'S COMING ========================= -->
+    <section id="coming" class="section" aria-labelledby="coming-title">
+      <div class="container">
+        <p class="section-label">02 / What's coming</p>
+        <h2 id="coming-title" class="section-title">On the bench right now.</h2>
+        <p class="section-intro">The first kits and builds in the works. Names, specs and photos will change as they get closer to done.</p>
+
+        <!-- PRODUCT PLACEHOLDERS: swap the names, text and images (images/kit-0X.svg)
+             for the real thing. Photos at 4:3, about 1200x900, work best. -->
+        <ul class="cards">
+          <li class="card">
+            <div class="card__media">
+              <img src="images/kit-01.svg" alt="Placeholder drawing of a small circuit board with a chip, copper traces and an LED." width="400" height="300" loading="lazy" decoding="async">
+            </div>
+            <div class="card__body">
+              <p class="card__meta"><span>01 · Kit</span><span class="card__status">In development</span></p>
+              <h3 class="card__title">Ignition</h3>
+              <p class="card__text">A beginner-friendly soldering kit. Every part labeled, every step filmed, and nothing you can't finish in an afternoon.</p>
+            </div>
+          </li>
+          <li class="card">
+            <div class="card__media">
+              <img src="images/kit-02.svg" alt="Placeholder drawing of a handheld device with a screen showing a live graph." width="400" height="300" loading="lazy" decoding="async">
+            </div>
+            <div class="card__body">
+              <p class="card__meta"><span>02 · Kit</span><span class="card__status">Prototyping</span></p>
+              <h3 class="card__title">Telemetry</h3>
+              <p class="card__text">A compact sensor-and-display kit for the bike, the car or the bench. Build it, mount it, watch the numbers.</p>
+            </div>
+          </li>
+          <li class="card">
+            <div class="card__media">
+              <img src="images/kit-03.svg" alt="Placeholder blueprint of a custom enclosure with dimension lines." width="400" height="300" loading="lazy" decoding="async">
+            </div>
+            <div class="card__body">
+              <p class="card__meta"><span>03 · Custom</span><span class="card__status">Planned</span></p>
+              <h3 class="card__title">Workbench</h3>
+              <p class="card__text">One-off custom hardware, made to order. Got an idea that needs a box of electronics? Get in touch.</p>
+            </div>
+          </li>
+        </ul>
+        <!-- /PRODUCT PLACEHOLDERS -->
+      </div>
+    </section>
+
+    <!-- ============================== SHOP ==============================
+         Hidden until the store launches. To turn it on:
+           1. Delete `hidden` from the <section> below.
+           2. Delete `hidden` from the Shop link in the header <nav>.
+         Checkout plan: Stripe Checkout + a Cloudflare Worker.
+         See README.md → "Adding the shop later".
+         ==================================================================== -->
+    <section id="shop" class="section" aria-labelledby="shop-title" hidden>
+      <div class="container">
+        <p class="section-label">Shop</p>
+        <h2 id="shop-title" class="section-title">Kits and builds.</h2>
+
+        <ul class="cards">
+          <!-- One <li> per product. data-price-id = the Stripe Price ID (price_...). -->
+          <li class="card">
+            <div class="card__media">
+              <img src="images/kit-01.svg" alt="" width="400" height="300" loading="lazy" decoding="async">
+            </div>
+            <div class="card__body">
+              <p class="card__meta"><span>Kit</span><span class="card__price">$00</span></p>
+              <h3 class="card__title">Product name</h3>
+              <p class="card__text">Short description.</p>
+              <button class="btn btn--primary card__buy" type="button" data-price-id="price_REPLACE_ME">Buy now</button>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+    <!-- ============================ /SHOP =============================== -->
+
+    <!-- ============================= CONTACT ============================ -->
+    <section id="contact" class="section" aria-labelledby="contact-title">
+      <div class="container">
+        <p class="section-label">03 / Contact</p>
+        <h2 id="contact-title" class="section-title">Say hello.</h2>
+        <p class="section-intro">Questions, an idea for a custom build, or want a heads-up when the first kits drop? Email me.</p>
+
+        <a class="contact__email" href="mailto:hello@sarkicustoms.com">hello@sarkicustoms.com</a>
+
+        <!-- SOCIAL LINKS: replace each href="#" with your profile URL.
+             Links left as "#" show as "Soon" and can't be clicked, so it's
+             safe to launch before every account exists. -->
+        <ul class="social" aria-label="Sarki Customs on social media">
+          <li><a href="#"><span class="social__name">YouTube</span><span class="social__note">Build videos</span></a></li>
+          <li><a href="#"><span class="social__name">TikTok</span><span class="social__note">Short clips</span></a></li>
+          <li><a href="#"><span class="social__name">Instagram</span><span class="social__note">Photos</span></a></li>
+          <li><a href="https://github.com/sarkikarl"><span class="social__name">GitHub</span><span class="social__note">@sarkikarl</span></a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>© 2026 Sarki Customs</p>
+      <p>Support: <a href="mailto:support@sarkicustoms.com">support@sarkicustoms.com</a></p>
+      <p><a href="#top">Back to top ↑</a></p>
+    </div>
+  </footer>
+</body>
+</html>

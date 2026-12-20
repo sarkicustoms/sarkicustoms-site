@@ -1,0 +1,26 @@
+# Original, unblurred hero photo. Cloudflare Pages publishes every file in
+# the repo, so only the blurred copies in images/ are committed.
+# Rebuild them with: python3 tools/make_images.py
+background-site.jpg
+background.jpg
+
+# Local notes / AI brief, not part of the site.
+setup.claude
+
+# Secrets (e.g. Stripe keys for local testing). Real ones go in the
+# Cloudflare dashboard, never in git.
+.env
+.env.*
+.dev.vars
+
+# Cloudflare / tooling
+.wrangler/
+node_modules/
+__pycache__/
+
+# Editor and OS clutter
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db

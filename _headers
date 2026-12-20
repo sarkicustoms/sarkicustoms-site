@@ -1,0 +1,13 @@
+# Cloudflare Pages response headers. Not served as a page.
+# Docs: https://developers.cloudflare.com/pages/configuration/headers/
+#
+# The Content-Security-Policy only allows files from this site, so no
+# third-party scripts, trackers or fonts can load. If you later embed
+# something external (e.g. a YouTube player), add its domain here, for
+# example: frame-src https://www.youtube-nocookie.com
+
+/*
+  Content-Security-Policy: default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
