@@ -6,7 +6,7 @@
 
 :root {
   /* Brand: the one accent color (buttons, labels, highlights) */
-  --accent: #ff6b1a;
+  --accent: #14b8a6;
   --accent-ink: #0a0b0d;        /* text on top of --accent */
 
   /* Surfaces, darkest to lightest */

@@ -20,17 +20,17 @@
 
   <!-- enclosure -->
   <rect x="110" y="80" width="170" height="130" rx="10" fill="#15181d" stroke="#8a919c" stroke-width="2"/>
-  <rect x="126" y="96" width="138" height="98" rx="4" fill="none" stroke="#ff6b1a" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <rect x="126" y="96" width="138" height="98" rx="4" fill="none" stroke="#14b8a6" stroke-width="1.5" stroke-dasharray="6 5"/>
   <g fill="none" stroke="#4a515c" stroke-width="2">
     <circle cx="122" cy="92" r="4"/><circle cx="268" cy="92" r="4"/>
     <circle cx="122" cy="198" r="4"/><circle cx="268" cy="198" r="4"/>
   </g>
 
   <!-- crosshair -->
-  <g fill="none" stroke="#ff6b1a" stroke-width="2">
+  <g fill="none" stroke="#14b8a6" stroke-width="2">
     <circle cx="195" cy="145" r="16"/>
     <path d="M195 120V170M170 145H220" stroke-width="1.5"/>
   </g>
 
-  <text x="20" y="282" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" letter-spacing="2" fill="#7f8690">BUILD-03 · WORKBENCH</text>
+  <text x="20" y="282" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" letter-spacing="2" fill="#7f8690">CUSTOM BUILDS</text>
 </svg>

@@ -5,8 +5,8 @@
       <path d="M20 0H0V20" fill="none" stroke="#1b1f25" stroke-width="1"/>
     </pattern>
     <radialGradient id="glow">
-      <stop offset="0" stop-color="#ff6b1a" stop-opacity=".55"/>
-      <stop offset="1" stop-color="#ff6b1a" stop-opacity="0"/>
+      <stop offset="0" stop-color="#14b8a6" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#14b8a6" stop-opacity="0"/>
     </radialGradient>
   </defs>
   <rect width="400" height="300" fill="#121418"/>
@@ -20,13 +20,13 @@
   </g>
 
   <!-- traces -->
-  <g fill="none" stroke="#ff6b1a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+  <g fill="none" stroke="#14b8a6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
     <path d="M155 115H128V92"/>
     <path d="M155 145H118V188H140"/>
     <path d="M245 130H272V98H290"/>
     <path d="M245 160H262V190H280"/>
   </g>
-  <g fill="#121418" stroke="#ff6b1a" stroke-width="2">
+  <g fill="#121418" stroke="#14b8a6" stroke-width="2">
     <circle cx="128" cy="88" r="5"/>
     <circle cx="144" cy="188" r="5"/>
     <circle cx="294" cy="98" r="5"/>
@@ -39,7 +39,7 @@
 
   <!-- LED -->
   <circle cx="284" cy="190" r="30" fill="url(#glow)"/>
-  <circle cx="284" cy="190" r="7" fill="#ff6b1a"/>
+  <circle cx="284" cy="190" r="7" fill="#14b8a6"/>
 
   <!-- header pins -->
   <g fill="#8a919c">
@@ -48,5 +48,5 @@
     <rect x="215" y="207" width="6" height="6"/><rect x="227" y="207" width="6" height="6"/>
   </g>
 
-  <text x="20" y="282" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" letter-spacing="2" fill="#7f8690">PROTO-01 · IGNITION</text>
+  <text x="20" y="282" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12" letter-spacing="2" fill="#7f8690">HARDWARE</text>
 </svg>

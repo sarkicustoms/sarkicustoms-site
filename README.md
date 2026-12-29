@@ -1,6 +1,6 @@
 # Sarki Customs — sarkicustoms.com
 
-The website for Sarki Customs, a one-person shop for custom hardware and DIY electronics kits. Plain HTML, CSS and a little JavaScript: no framework, no build step, nothing to install.
+The website for Sarki Customs, a small team supplying finished electronics hardware and software. Plain HTML, CSS and a little JavaScript: no framework, no build step, nothing to install.
 
 ![The Sarki Customs home page](docs/screenshot.jpg)
 
@@ -32,7 +32,7 @@ Open <http://localhost:8000>. Edit a file, save, refresh. (Double-clicking `inde
 
 **Text and placeholders.** Everything visible is in `index.html`. Placeholders are marked with HTML comments; search the file for `PLACEHOLDER`, `LOGO`, `SOCIAL LINKS` and `SHOP`.
 
-**Colors.** Change the variables at the top of `styles.css` (`--accent` is the orange). The accent also appears in a few files that can't read CSS variables: `favicon.svg`, `images/kit-0*.svg`, `apple-touch-icon.png`, `images/og-image.jpg` and `<meta name="theme-color">` in the HTML files.
+**Colors.** Change the variables at the top of `styles.css` (`--accent` is the teal). The accent also appears in a few files that can't read CSS variables: `favicon.svg`, `images/kit-0*.svg`, `apple-touch-icon.png`, `images/og-image.jpg` and `<meta name="theme-color">` in the HTML files.
 
 **Logo.** The header logo is an SVG mark plus text. To use an image, follow the `LOGO` comment in `index.html`.
 
