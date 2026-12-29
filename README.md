@@ -20,38 +20,28 @@ Open <http://localhost:8000>. Edit a file, save, refresh. (Double-clicking `inde
 | --- | --- |
 | `index.html` | The whole site: hero, About, What's coming, Shop (hidden), Contact, footer |
 | `styles.css` | All styling. Colors, fonts and sizes are variables at the top |
+| `hologram.js` | Draws the spinning hologram (hero background and header logo) with WebGL |
 | `main.js` | Small extras: disables placeholder social links, highlights the current nav item |
 | `404.html` | "Page not found" page |
-| `favicon.svg`, `apple-touch-icon.png` | Browser tab icon and iPhone home-screen icon |
-| `images/` | Blurred hero backgrounds, product placeholders, social preview image (`og-image.jpg`) |
+| `favicon.png`, `apple-touch-icon.png` | Browser tab icon and iPhone home-screen icon |
+| `images/` | Still hologram images, product placeholders, social preview image (`og-image.jpg`) |
 | `_headers` | Security headers for Cloudflare Pages (not served as a page) |
 | `robots.txt` | Lets search engines index the site |
-| `tools/make_images.py` | Optional: rebuilds the blurred hero images from a photo |
+| `fonts/` | The font drawn on the hologram, and its license |
 
 ## Editing the site
 
 **Text and placeholders.** Everything visible is in `index.html`. Placeholders are marked with HTML comments; search the file for `PLACEHOLDER`, `LOGO`, `SOCIAL LINKS` and `SHOP`.
 
-**Colors.** Change the variables at the top of `styles.css` (`--accent` is the teal). The accent also appears in a few files that can't read CSS variables: `favicon.svg`, `images/kit-0*.svg`, `apple-touch-icon.png`, `images/og-image.jpg` and `<meta name="theme-color">` in the HTML files.
+**Colors.** Change the variables at the top of `styles.css` (`--accent` is the teal). The accent also appears in a few files that can't read CSS variables: `hologram.js`, `images/kit-0*.svg`, the icons and hologram pictures and `<meta name="theme-color">` in the HTML files.
 
-**Logo.** The header logo is an SVG mark plus text. To use an image, follow the `LOGO` comment in `index.html`.
+**Hologram.** `hologram.js` is the browser version of [sarkicustoms-hologram](https://github.com/sarkicustoms/sarkicustoms-hologram). It draws into any element with `data-hologram="full"` (code panel and ring) or `data-hologram="ring"` (just the ring, used as the header logo). The code on the panel, the order on its back and the spin speed are constants at the top of the file. It pauses off screen and holds still for visitors who ask for reduced motion.
+
+The still images come from that repo's `hologram --png` output: `images/hologram.webp` and `images/logo-ring.webp` (shown until the live version starts, or if WebGL 2 isn't available), `favicon.png`, `apple-touch-icon.png` and `images/og-image.jpg`. Re-export them if the hologram changes.
 
 **Social links.** Replace each `href="#"` in the Contact section with your profile URL. Until you do, the link shows "Soon" and can't be clicked, so launching before every account exists is fine.
 
 **Product cards.** Swap `images/kit-01.svg` … `kit-03.svg` for real photos (4:3, around 1200×900, JPG or WebP) and update the `src` and `alt` text.
-
-**Hero background.** The blurred backgrounds in `images/hero-*.webp` are made from `background-site.jpg`. To use a different photo or change the blur:
-
-```bash
-pip install Pillow
-python3 tools/make_images.py                       # rebuild from background-site.jpg
-python3 tools/make_images.py new-photo.jpg --blur 0.005   # more blur (default 0.003)
-python3 tools/make_images.py --focus-x 0.3          # phone crop: keep more of the left side
-```
-
-To show more or less of the photo behind the text, change `--hero-shade` in `styles.css` (lower = more photo).
-
-The original photo is in `.gitignore` on purpose: Cloudflare Pages publishes every file in the repo, and only the blurred versions should be public.
 
 ## How deploys work (Cloudflare Pages)
 
@@ -89,4 +79,4 @@ The current security headers already allow this flow: the request goes to your o
 
 ## License
 
-The code (HTML, CSS, JavaScript, `tools/`) is MIT licensed, © sarkikarl: <https://github.com/sarkikarl>. The Sarki Customs name, logo and photos are not covered by the license; all rights reserved. See [LICENSE](LICENSE).
+The code (HTML, CSS, JavaScript) is MIT licensed, © sarkikarl: <https://github.com/sarkikarl>. The Sarki Customs name, logo and photos are not covered by the license; all rights reserved. The hologram font (DejaVu Sans Mono) has [its own license](fonts/DejaVu-LICENSE.txt). See [LICENSE](LICENSE).

@@ -1,6 +1,5 @@
-# Original, unblurred hero photo. Cloudflare Pages publishes every file in
-# the repo, so only the blurred copies in images/ are committed.
-# Rebuild them with: python3 tools/make_images.py
+# Original hero photo, no longer used. Cloudflare Pages publishes every file
+# in the repo, so keep it out.
 background-site.jpg
 background.jpg
 

@@ -9,17 +9,16 @@
   <meta name="color-scheme" content="dark">
   <!-- Root-relative paths (/styles.css) on purpose: this page is served for
        any missing URL, e.g. /some/deep/path, where relative paths would break. -->
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.png" type="image/png" sizes="96x96">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="stylesheet" href="/styles.css">
+  <script src="/hologram.js" defer></script>
 </head>
 <body>
   <main class="hero hero--404">
-    <picture class="hero__bg">
-      <source media="(min-aspect-ratio: 1/1)" srcset="/images/hero-wide.webp" type="image/webp">
-      <source srcset="/images/hero-tall.webp" type="image/webp">
-      <img src="/images/hero-tall.jpg" alt="" width="720" height="1280">
-    </picture>
+    <div class="hero__holo holo" data-hologram="full" aria-hidden="true">
+      <img src="/images/hologram.webp" alt="" width="900" height="900">
+    </div>
 
     <div class="container hero__content">
       <p class="error-code">Error 404</p>

@@ -23,10 +23,6 @@
   --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --font-mono: ui-monospace, "SF Mono", "Cascadia Mono", "Roboto Mono", Menlo, Consolas, "Liberation Mono", monospace;
 
-  /* Hero photo darkening: 1 = default, lower shows more photo (e.g. 0.8),
-     higher hides more. Text contrast drops below ~0.7. */
-  --hero-shade: 1;
-
   /* Layout */
   --container: 72rem;
   --gutter: clamp(1.25rem, 4vw, 2.5rem);
@@ -115,7 +111,7 @@ main:focus { outline: none; }
   min-height: var(--header-h);
 }
 
-/* Logo: SVG mark + text. Swap for an <img> later (see comment in index.html). */
+/* Logo: the live hologram ring + text. */
 .logo {
   display: inline-flex;
   align-items: center;
@@ -128,10 +124,7 @@ main:focus { outline: none; }
   text-transform: uppercase;
   white-space: nowrap;
 }
-.logo__mark { width: 30px; height: 30px; flex: none; }
-.logo__mark-bg { fill: var(--surface-2); stroke: var(--border); }
-.logo__mark-trace { fill: none; stroke: var(--accent); stroke-width: 3; stroke-linecap: round; }
-.logo__mark-pad { fill: var(--bg); stroke: var(--accent); stroke-width: 2; }
+.logo__mark { width: 104px; height: 52px; margin-left: -8px; flex: none; }
 .logo__sub { margin-left: 0.45em; color: var(--text-muted); font-weight: 600; }
 
 .site-nav ul {
@@ -162,17 +155,13 @@ main:focus { outline: none; }
   background: var(--accent);
 }
 
-/* Phones: tighten the header so logo + nav fit on one row. */
+/* Phones: the ring already carries the name, so drop the text beside it. */
 @media (max-width: 30rem) {
-  .logo { font-size: 0.8125rem; letter-spacing: 0.1em; gap: 0.5rem; }
+  .logo__word { display: none; }
+  .logo__mark { width: clamp(72px, 25vw, 104px); height: auto; aspect-ratio: 2; }
   .site-nav ul { gap: 0; }
   .site-nav a { padding-inline: 0.45rem; font-size: 0.875rem; }
   .site-nav a[aria-current]::after { inset-inline: 0.45rem; }
-}
-
-/* Narrow phones: drop the second word of the logo (the hero shows the full name). */
-@media (max-width: 23.5rem) {
-  .logo__sub { display: none; }
 }
 
 @media (min-width: 48rem) {
@@ -223,59 +212,55 @@ main:focus { outline: none; }
   overflow: hidden;
 }
 
-.hero__bg,
-.hero__bg img {
+/* Hologram: fills its box. The still image shows until hologram.js is drawing. */
+.holo { position: relative; display: block; }
+.holo img,
+.holo canvas {
   position: absolute;
   inset: 0;
+  display: block;
   width: 100%;
   height: 100%;
 }
-.hero__bg { z-index: -2; }
-.hero__bg img { object-fit: cover; object-position: 50% 40%; }
+.holo.is-live img { visibility: hidden; }
+.holo:not(.is-live) canvas { visibility: hidden; }
 
-/* Darken the photo so text stays readable. Phones: mostly from the bottom. */
-.hero::before {
-  content: "";
+/* Phones and tablets: above the text. Wider screens: on the right. */
+.hero__holo {
   position: absolute;
-  inset: 0;
   z-index: -1;
-  opacity: var(--hero-shade);
-  background:
-    linear-gradient(180deg,
-      rgba(10, 11, 13, 0.4) 0%,
-      rgba(10, 11, 13, 0.15) 28%,
-      rgba(10, 11, 13, 0.8) 60%,
-      var(--bg) 100%);
+  top: var(--header-h);
+  left: 50%;
+  width: var(--holo-size);
+  height: var(--holo-size);
+  transform: translateX(-50%);
+}
+.hero { --holo-size: min(100vw, 36rem, 48svh); }
+@media (max-width: 63.99rem) {
+  .hero { padding-top: calc(var(--header-h) + var(--holo-size) + 0.5rem); }
+}
+@media (min-width: 64rem) {
+  .hero { --holo-size: min(56vw, 100svh - var(--header-h), 54rem); }
+  .hero__holo {
+    top: calc(50% + var(--header-h) / 2);
+    left: auto;
+    right: max(-1rem, (100vw - var(--container)) / 2 - 3rem);
+    transform: translateY(-50%);
+  }
 }
 
-/* Faint blueprint grid over the photo. */
+/* Faint blueprint grid behind the hologram. */
 .hero::after {
   content: "";
   position: absolute;
   inset: 0;
-  z-index: -1;
+  z-index: -2;
   background-image:
     linear-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px),
     linear-gradient(90deg, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
   background-size: 48px 48px;
   -webkit-mask-image: radial-gradient(ellipse 80% 70% at 30% 60%, #000 20%, transparent 75%);
   mask-image: radial-gradient(ellipse 80% 70% at 30% 60%, #000 20%, transparent 75%);
-}
-
-/* Wider screens: darken from the left, where the text sits. */
-@media (min-width: 48rem) {
-  .hero::before {
-    background:
-      linear-gradient(90deg,
-        rgba(10, 11, 13, 0.82) 0%,
-        rgba(10, 11, 13, 0.5) 45%,
-        rgba(10, 11, 13, 0.08) 100%),
-      linear-gradient(180deg,
-        rgba(10, 11, 13, 0.35) 0%,
-        rgba(10, 11, 13, 0) 22%,
-        rgba(10, 11, 13, 0) 65%,
-        var(--bg) 100%);
-  }
 }
 
 .eyebrow {
